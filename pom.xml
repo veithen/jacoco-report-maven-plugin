@@ -27,7 +27,7 @@
 
     <groupId>com.github.veithen.maven</groupId>
     <artifactId>jacoco-report-maven-plugin</artifactId>
-    <version>0.5.1</version>
+    <version>0.5.2-SNAPSHOT</version>
     <packaging>maven-plugin</packaging>
 
     <name>jacoco-report-maven-plugin</name>
@@ -45,13 +45,13 @@
         <url>https://github.com/veithen/jacoco-report-maven-plugin/tree/master</url>
         <connection>scm:git:http://github.com/veithen/jacoco-report-maven-plugin.git</connection>
         <developerConnection>scm:git:https://github.com/veithen/jacoco-report-maven-plugin.git</developerConnection>
-        <tag>0.5.1</tag>
+        <tag>HEAD</tag>
     </scm>
 
     <properties>
         <github.repository>jacoco-report-maven-plugin</github.repository>
         <javaVersion>11</javaVersion>
-        <project.build.outputTimestamp>2026-12-12T11:19:20Z</project.build.outputTimestamp>
+        <project.build.outputTimestamp>2026-12-12T11:19:46Z</project.build.outputTimestamp>
         <maven.version>3.10.3</maven.version>
     </properties>
 
