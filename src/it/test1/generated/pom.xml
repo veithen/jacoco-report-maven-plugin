@@ -34,18 +34,18 @@
     <build>
         <plugins>
             <plugin>
-                <groupId>com.github.veithen.maven</groupId>
-                <artifactId>xjc-maven-plugin</artifactId>
-                <version>0.2.1</version>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>jaxb2-maven-plugin</artifactId>
+                <version>4.3.1</version>
                 <executions>
                     <execution>
                         <goals>
-                            <goal>generate-sources</goal>
+                            <goal>xjc</goal>
                         </goals>
                         <configuration>
-                            <files>
-                                <file>src/main/xsd/shiporder.xsd</file>
-                            </files>
+                            <sources>
+                                <source>src/main/xsd/shiporder.xsd</source>
+                            </sources>
                         </configuration>
                     </execution>
                 </executions>
